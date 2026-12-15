@@ -222,6 +222,9 @@ a{color:inherit}
 .pagehead{background:var(--canvas);color:#fff;padding:80px 0 72px}
 .pagehead h1{margin-top:16px;max-width:15em;font:500 clamp(2.4rem,5.4vw,4.4rem)/1.05 var(--serif);letter-spacing:-.012em}
 .pagehead .lead{margin-top:22px;max-width:34em;font-size:1.2rem;line-height:1.6;color:var(--muted-dark)}
+.pagehead .tagline{margin-top:20px;max-width:22em;font:500 clamp(1.5rem,3vw,2.25rem)/1.2 var(--serif);color:var(--muted-dark)}
+.hero .byname{font:500 clamp(1.7rem,3.2vw,2.5rem)/1.2 var(--serif);letter-spacing:.005em;color:#fff}
+.hero .byname+.kicker{margin-top:8px}
 @media (max-width:760px){.pagehead{padding:48px 0 44px}}
 .fr-list{margin:0;padding:0;list-style:none;border-top:1px solid var(--ink)}
 .fr-list li{border-bottom:1px solid var(--line)}
