@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/site.css?v=2026-12-15">
+<link rel="stylesheet" href="/site.css?v=2026-12-16">
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -61,6 +61,21 @@
       <article class="cap" id="gestao-administrativa"><h3>Gestão administrativa e eficiência</h3><p>Gestão integrada das áreas administrativa, RH, TI e jurídica, com Centro de Serviços Compartilhados e padronização de processos.</p><p class="terms">Centro de Serviços Compartilhados, BPO contábil e fiscal, outsourcing, centros de custo e lucro.</p></article>
       <article class="cap" id="ma-tributos"><h3>M&amp;A, tributos e estrutura societária</h3><p>Due diligence e operações de compra e venda, planejamento tributário e reorganização societária, com ganho financeiro e conformidade.</p><p class="terms">Due diligence, planejamento tributário, reorganização societária, revisão fiscal.</p></article>
     </div>
+  </div>
+</section>
+
+<section class="sec on-light" id="recuperacao" aria-labelledby="h-recuperacao">
+  <div class="wrap">
+    <h2 class="statement" id="h-recuperacao">Recuperar, reorganizar e sustentar.</h2>
+    <p class="lead">Reversão de empresas em risco de insolvência: liderança, caixa, dívida e controles reorganizados até a estabilização da operação.</p>
+    <div class="tabs" id="abas">
+      <div class="tablist" role="tablist" aria-label="Frentes de recuperação"><button type="button" role="tab" id="tab-gestao" aria-controls="panel-gestao" aria-selected="true">Gestão e liderança</button><button type="button" role="tab" id="tab-rentabilidade" aria-controls="panel-rentabilidade" aria-selected="false" tabindex="-1">Rentabilidade e caixa</button><button type="button" role="tab" id="tab-divida" aria-controls="panel-divida" aria-selected="false" tabindex="-1">Dívida e passivo fiscal</button><button type="button" role="tab" id="tab-controles" aria-controls="panel-controles" aria-selected="false" tabindex="-1">Inventário e controles</button></div>
+      <div class="tabpanel" role="tabpanel" id="panel-gestao" aria-labelledby="tab-gestao"><h3>Reestruturação da liderança e da gestão.</h3><div><p>Reestruturação da liderança e da gestão de empresas em crise, até a estabilização da operação.</p><ul><li>Estrutura de liderança redesenhada</li><li>Pendências operacionais e administrativas resolvidas</li><li>Operação estabilizada</li></ul></div></div>
+      <div class="tabpanel" role="tabpanel" id="panel-rentabilidade" aria-labelledby="tab-rentabilidade"><h3>Orçamento, caixa e capital de giro.</h3><div><p>Orçamento, fluxo de caixa e controle de capital de giro voltados à recuperação da rentabilidade.</p><ul><li>Orçamento estruturado</li><li>Fluxo de caixa projetado</li><li>Controle do capital de giro</li></ul></div></div>
+      <div class="tabpanel" role="tabpanel" id="panel-divida" aria-labelledby="tab-divida"><h3>Dívida e passivo fiscal sob controle.</h3><div><p>Reestruturação de dívidas e do perfil de endividamento e regularização de passivo fiscal de ICMS de grande porte.</p><ul><li>Reestruturação de dívidas</li><li>Regularização de passivo fiscal de ICMS</li><li>Perfil de endividamento reorganizado</li></ul></div></div>
+      <div class="tabpanel" role="tabpanel" id="panel-controles" aria-labelledby="tab-controles"><h3>Controles que sustentam a operação.</h3><div><p>Inventário, controles e saneamento de pendências operacionais e administrativas.</p><ul><li>Inventário conduzido</li><li>Controles internos implantados</li><li>Pendências administrativas saneadas</li></ul></div></div>
+    </div>
+    <p class="tabs-note">Resultados apresentados sem identificar clientes ou empresas.</p>
   </div>
 </section>
 
@@ -225,6 +240,36 @@
     <p class="legal">© 2026 Carlos Alberto Martins Silva</p>
   </div>
 </footer>
+<script>
+(function () {
+  var root = document.getElementById("abas");
+  if (!root) return;
+  var tabs = Array.prototype.slice.call(root.querySelectorAll('[role="tab"]'));
+  var panels = tabs.map(function (t) { return document.getElementById(t.getAttribute("aria-controls")); });
+  root.className += " js-tabs";
+  function show(i, focus) {
+    tabs.forEach(function (t, k) {
+      var on = k === i;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+      panels[k].hidden = !on;
+    });
+    if (focus) tabs[i].focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () { show(i, false); });
+    t.addEventListener("keydown", function (e) {
+      var n = tabs.length, k = null;
+      if (e.key === "ArrowRight") k = (i + 1) % n;
+      else if (e.key === "ArrowLeft") k = (i + n - 1) % n;
+      else if (e.key === "Home") k = 0;
+      else if (e.key === "End") k = n - 1;
+      if (k !== null) { e.preventDefault(); show(k, true); }
+    });
+  });
+  show(0, false);
+})();
+</script>
 <script>
 (function () {
   var btn = document.getElementById("copiar");
