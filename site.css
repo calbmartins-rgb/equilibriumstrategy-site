@@ -144,11 +144,20 @@ a{color:inherit}
 .art .kw{margin-top:24px;max-width:38em;font-size:.98rem;color:var(--muted)}
 .art .kw b{font-weight:600;color:var(--ink)}
 .art .note{margin-top:16px;max-width:38em;font-size:.95rem;color:var(--muted)}
+.art .upd{margin-top:18px;max-width:38em;padding:14px 18px;border-left:3px solid var(--accent);background:var(--white);font-size:.98rem;line-height:1.55}
+.art .upd b{font-weight:600}
 .art .actions{margin-top:28px}
 .props{margin:0 0 44px;border-top:1px solid var(--ink)}
 .props div{padding:16px 0;border-bottom:1px solid var(--line)}
 .props dt{font:500 1.2rem/1.25 var(--serif)}
 .props dd{margin:6px 0 0;font-size:.98rem;line-height:1.55;color:var(--muted)}
+.sum{width:100%;margin:0 0 44px;border-collapse:collapse;border-top:1px solid var(--ink);font-size:.95rem;line-height:1.45}
+.sum th,.sum td{padding:12px 12px 12px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.sum thead th{font:600 .85rem/1.3 var(--sans);color:var(--accent)}
+.sum tbody th{width:28%;font:500 1.05rem/1.3 var(--serif)}
+.sum td{color:var(--muted)}
+.sum td:last-child{padding-right:0;color:var(--ink)}
+@media (max-width:640px){.sum{font-size:.88rem}.sum th,.sum td{padding-right:8px}}
 @media (max-width:980px){.art{grid-template-columns:1fr;gap:48px}}
 .research{background:var(--canvas);color:#fff;padding:96px 0}
 .res-top{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:64px}
