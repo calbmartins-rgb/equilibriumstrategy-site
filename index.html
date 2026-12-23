@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/site.css?v=2026-12-16bb">
+<link rel="stylesheet" href="/site.css?v=2026-12-23b">
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -48,6 +48,30 @@
         <a class="btn btn-line" href="#contato">Escrever</a>
       </div>
     </div>
+    <!-- Novidades: no máximo três itens. data-ate = último dia no ar; depois disso o item some sozinho. -->
+    <section class="news" id="novidades" aria-labelledby="h-news">
+      <div class="news-top"><h2 id="h-news">Novidades</h2><p>Atualizado em <time datetime="2026-12-23">23 de dezembro de 2026</time></p></div>
+      <div class="news-main" data-ate="2026-12-30">
+        <span class="t-tag">Estratégica</span>
+        <h3>Cobrança da CBS passa para 1º de março de 2027</h3>
+        <p>São dois meses a mais para simular o caixa e mapear créditos. Falta o referendo do Plenário do STF.</p>
+        <a class="news-more" href="/artigos/#adiamento-marco-2027">Ler a análise<span class="sr-only"> sobre o adiamento da cobrança da CBS</span></a>
+      </div>
+      <div class="news-side">
+        <div class="news-item" data-ate="2027-01-22"><span class="t-tag">Técnica</span><h3><a href="/artigos/#semana-reforma">Regras de 18 documentos fiscais agora estão em um só ato</a></h3></div>
+        <div class="news-item" data-ate="2027-01-22"><span class="t-tag">Técnica</span><h3><a href="/artigos/#cbs-2027">Alíquota de referência da CBS fixada em 10,5% para 2027</a></h3></div>
+      </div>
+    </section>
+    <script>
+    (function(){
+      var n=document.getElementById('novidades'),d=new Date(),p=function(x){return(x<10?'0':'')+x};
+      var hoje=d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate());
+      n.querySelectorAll('[data-ate]').forEach(function(e){if(e.getAttribute('data-ate')<hoje)e.remove()});
+      var m=n.querySelector('.news-main'),l=n.querySelector('.news-side');
+      if(!l.querySelector('.news-item')){l.remove();l=null}
+      if(!m&&!l)n.remove();else if(!m||!l)n.classList.add('news-one');
+    })();
+    </script>
     <h2 class="sr-only">Destaques</h2>
     <div class="mosaic">
       <a class="tile t-a" href="#responsabilidade">
