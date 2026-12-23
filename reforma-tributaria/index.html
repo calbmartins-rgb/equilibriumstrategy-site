@@ -25,6 +25,23 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css?v=2026-12-16b">
+<style>
+  .eq-lead-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px;align-items:center}
+  .eq-lead-note{font-size:.9rem;line-height:1.5;margin-top:12px;max-width:43rem;color:#e4ebff}
+  .eq-measure{position:fixed;z-index:1000;right:16px;bottom:16px;width:min(390px,calc(100% - 32px));box-sizing:border-box;background:#fff;color:#0b1b2b;border:1px solid #d9e1ea;border-radius:12px;box-shadow:0 8px 30px #061a3026;padding:16px;font-size:.9rem;line-height:1.45}
+  .eq-measure[hidden]{display:none}
+  .eq-measure p{margin:0 0 12px}
+  .eq-measure-actions{display:flex;flex-wrap:wrap;gap:8px}
+  .eq-measure-actions button{font:600 .85rem/1.25 var(--sans);border:1px solid #0b1b2b;border-radius:6px;background:#fff;color:#0b1b2b;padding:9px 12px;cursor:pointer}
+  .eq-measure-actions button:focus-visible,#eq-measure-settings:focus-visible{outline:3px solid #8fb2ff;outline-offset:2px}
+  #eq-measure-settings{font:inherit;background:transparent;color:#dbe5f1;border:0;text-decoration:underline;padding:0;cursor:pointer}
+  @media(max-width:620px){.eq-lead-actions .btn{width:100%;min-height:48px;height:auto;padding:12px 20px;white-space:normal;text-align:center}}
+</style>
+<script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Pular para o conteúdo</a>
@@ -41,6 +58,8 @@
     <div class="rt-head">
       <h1 class="statement" id="h-rt">Reforma tributária: uma decisão de caixa, margem e governança.</h1>
       <p class="lead">A transição começou em 2026 e vai até 2033. Para quem decide, o tema deixou de ser só conformidade fiscal e passou a ser estratégia financeira.</p>
+      <div class="eq-lead-actions"><a class="btn btn-white" data-eq-lead-form href="https://docs.google.com/forms/d/e/1FAIpQLSden2Mn2e2gh-3iKRpnLGI2HickHmU_ilp9-8oO_nbkQ6kVIw/viewform" target="_blank" rel="noopener noreferrer">Solicitar diagnóstico tributário</a></div>
+      <p class="eq-lead-note">Envie seu interesse pelo formulário para receber nosso retorno. A origem da visita, inclusive o identificador de clique quando disponível, acompanha o envio para medir a captação.</p>
     </div>
     <ol class="rt-line" aria-label="Calendário da transição">
       <li class="rt-step"><b>2026</b><h3>Ano de testes</h3><p>Alíquotas de teste de 0,9% para a CBS e de 0,1% para o IBS, e adaptação dos documentos fiscais.</p></li>
@@ -63,7 +82,7 @@
     </div>
     <div class="rt-foot">
       <p>Esta frente se apoia na experiência em auditoria, controladoria, planejamento tributário, implantação de ERP e gestão de caixa.</p>
-      <a class="btn btn-white" href="https://wa.me/5561992497929?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Equilibrium%20Strategy%20e%20quero%20solicitar%20um%20diagn%C3%B3stico%20tribut%C3%A1rio." target="_blank" rel="noopener noreferrer">Solicitar diagnóstico tributário</a>
+      <a class="btn btn-white" href="https://wa.me/5561992497929?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Equilibrium%20Strategy%20e%20quero%20solicitar%20um%20diagn%C3%B3stico%20tribut%C3%A1rio." target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp</a>
       <a class="btn btn-line" href="mailto:tributario@equilibriumstrategy.com.br?subject=Reforma%20tribut%C3%A1ria">Conversar sobre a reforma tributária <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 10h13M11 4l6 6-6 6"/></svg></a>
     </div>
   </div>
@@ -91,7 +110,8 @@
     <p class="sub">Atuação em âmbito nacional.</p>
     <div class="mail-row">
       <span class="mail" id="email">contato@equilibriumstrategy.com.br</span>
-      <a class="btn btn-white" href="https://wa.me/5561992497929?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Equilibrium%20Strategy%20e%20quero%20solicitar%20um%20diagn%C3%B3stico." target="_blank" rel="noopener noreferrer">Solicitar diagnóstico</a>
+      <a class="btn btn-white" data-eq-lead-form href="https://docs.google.com/forms/d/e/1FAIpQLSden2Mn2e2gh-3iKRpnLGI2HickHmU_ilp9-8oO_nbkQ6kVIw/viewform" target="_blank" rel="noopener noreferrer">Preencher formulário de contato</a>
+      <a class="btn btn-white" href="https://wa.me/5561992497929?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Equilibrium%20Strategy%20e%20quero%20solicitar%20um%20diagn%C3%B3stico." target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp</a>
       <a class="btn btn-line" href="mailto:contato@equilibriumstrategy.com.br?subject=Contato%20pelo%20site">Escrever</a>
       <button class="btn btn-line" type="button" id="copiar">Copiar endereço</button>
     </div>
@@ -105,7 +125,7 @@
       <nav aria-label="Conteúdo"><p class="col-title">Conteúdo</p><a href="/reforma-tributaria/">Reforma tributária</a><a href="/atuacao/">Atuação</a><a href="/#responsabilidade">Responsabilidade</a><a href="/atuacao/#setores">Setores</a><a href="/atuacao/#casos">Casos</a><a href="/artigos/">Artigos</a><a href="/artigos/#pesquisa">Pesquisa</a></nav>
       <nav aria-label="Perfil"><p class="col-title">Perfil</p><a href="/sobre/">Sobre</a><a href="#contato">Contato</a><a href="/">Início</a></nav>
     </div>
-    <p class="legal">© 2026 Carlos Alberto Martins Silva</p>
+    <p class="legal">© 2026 Carlos Alberto Martins Silva · <button type="button" id="eq-measure-settings">Preferências de medição</button></p>
   </div>
 </footer>
 <script>
@@ -137,5 +157,38 @@
 })();
 </script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Início", "item": "https://equilibriumstrategy.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Reforma tributária", "item": "https://equilibriumstrategy.com.br/reforma-tributaria/"}]}</script>
+<aside class="eq-measure" id="eq-measure" aria-label="Preferências de medição de anúncios" hidden>
+  <p>Podemos usar a tag do Google Ads para medir a eficácia dos anúncios, sem personalização de publicidade. O formulário e os canais de contato funcionam mesmo se você recusar.</p>
+  <div class="eq-measure-actions"><button type="button" id="eq-measure-deny">Recusar</button><button type="button" id="eq-measure-allow">Permitir medição</button></div>
+</aside>
+<script src="/crm-lead.js" defer></script>
+<script>
+(function(){
+  'use strict';
+  var key='eq_ads_measurement_v1', banner=document.getElementById('eq-measure'), loaded=false;
+  function read(){try{return localStorage.getItem(key);}catch(e){return null;}}
+  function save(value){try{localStorage.setItem(key,value);}catch(e){}}
+  function consent(allow){gtag('consent','update',{ad_storage:allow?'granted':'denied',ad_user_data:allow?'granted':'denied',ad_personalization:'denied',analytics_storage:'denied'});}
+  function loadTag(){
+    if(loaded)return;
+    loaded=true;
+    consent(true);
+    gtag('js',new Date());
+    gtag('set','ads_data_redaction',true);
+    gtag('config','AW-18652833757',{allow_ad_personalization_signals:false,allow_google_signals:false});
+    var script=document.createElement('script');script.async=true;script.src='https://www.googletagmanager.com/gtag/js?id=AW-18652833757';document.head.appendChild(script);
+  }
+  function choose(allow){
+    save(allow?'granted':'denied');
+    banner.hidden=true;
+    if(allow){loadTag();}else{consent(false);if(loaded){location.reload();}}
+  }
+  var choice=read();
+  if(choice==='granted'){loadTag();}else if(choice!=='denied'){banner.hidden=false;}
+  document.getElementById('eq-measure-allow').addEventListener('click',function(){choose(true);});
+  document.getElementById('eq-measure-deny').addEventListener('click',function(){choose(false);});
+  document.getElementById('eq-measure-settings').addEventListener('click',function(){banner.hidden=false;document.getElementById('eq-measure-deny').focus();});
+})();
+</script>
 </body>
 </html>
